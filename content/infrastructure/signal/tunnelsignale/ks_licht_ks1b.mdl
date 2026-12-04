@@ -23,7 +23,7 @@ return {
 									},
 									type = "FILE_REF",
 								},
-								green_idle = { 
+								idle_green = { 
 									params = { 
 										id = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/ani/blink.ani",
 									},
