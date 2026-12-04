@@ -65,10 +65,10 @@ return {
                 displayMode = "Horizontal",
                 postConstructionModifiable = true,
                 checkEnabledScript = {
-            	    fileName = "script/type_construction.script@checkEnabledFn",
+            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
                         key = "mw_tunnel_type",
-                        threshold = 1,
+                        threshold = "==1",
                     },
                 },
 			},
@@ -81,10 +81,10 @@ return {
                 displayMode = "Horizontal",
                 postConstructionModifiable = true,
                 checkEnabledScript = {
-            	    fileName = "script/type_construction.script@checkEnabledFn",
+            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
                         key = "mw_tunnel_type",
-                        threshold = 1,
+                        threshold = "==1",
                     },
                 },
 			},
@@ -97,10 +97,10 @@ return {
                 uiType = "ComboBox",
                 postConstructionModifiable = true,
                 checkEnabledScript = {
-            	    fileName = "script/type_construction.script@checkEnabledFn",
+            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
                         key = "mw_tunnel_type",
-                        threshold = 2,
+                        threshold = "==2",
                     },
                 },
 			},
@@ -112,10 +112,10 @@ return {
 			    tooltip = _("tooltip_ks_light"),
                 postConstructionModifiable = true,
                 checkEnabledScript = {
-            	    fileName = "script/type_construction.script@checkEnabledFn",
+            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
                         key = "mw_tunnel_type",
-                        threshold = 2,
+                        threshold = "==2",
                     },
                 },
 			},
@@ -139,11 +139,11 @@ return {
                 postConstructionModifiable = true,
                 group = "generalParams",
                 checkEnabledScript = {
-            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/oneway_construction.script@checkEnabledFn",
-                    params = {
-               	        key = "mw_tunnel_ks_optik",
-                        threshold = 4,
-                    },
+            	    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
+                params = {
+               	    key = "mw_tunnel_ks_optik",
+                    threshold = "==4",
+                },
                 },
 			},
 			{
@@ -154,10 +154,10 @@ return {
 				tooltip = _("tooltip_oneway"),
                 displayMode = "Horizontal",
                 checkEnabledScript = {
-                    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/oneway_construction.script@checkEnabledFn",
+                    fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
-                          key = "mw_tunnel_waypoint",
-                          threshold = 1,
+                   	    key = "mw_tunnel_waypoint",
+                        threshold = "==1",
                     },
                 },
                 group = "generalParams",
