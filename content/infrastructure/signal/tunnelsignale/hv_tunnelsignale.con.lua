@@ -157,7 +157,8 @@ return {
                     fileName = "mw_signalkomponenten::/infrastructure/signal/mw_signalkomponenten/script/signal_construction.script@checkEnabledFn",
                     params = {
                    	    key = "mw_tunnel_waypoint",
-                        threshold = "==1",
+                        threshold = "==2",
+                        fallback = "Disabled",
                     },
                 },
                 group = "generalParams",
